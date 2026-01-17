@@ -1,7 +1,7 @@
-# Virtex
++62 858-9101-0708# Virtex
 Download Virtex Via Termux ^_^
 
-CARA INSTALL NYA MELALUI TERMUX
+
 
 
 $ pkg update
